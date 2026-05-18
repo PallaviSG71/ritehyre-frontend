@@ -1,0 +1,244 @@
+.view-offers-page {
+    background-color: #f2f4f7;
+    min-height: 100vh;
+    padding: 60px 20px;
+}
+
+.view-offers-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.view-offers-header-section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.view-offers-title {
+    color: #19183B;
+    font-weight: 700;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.view-offers-subtitle {
+    color: #64748b;
+    font-size: 16px;
+}
+
+/* Grid */
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 30px;
+}
+
+/* Card — split design: dark blue top, light bottom */
+.offer-premium-card {
+    border-radius: 24px;
+    border: none;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.offer-premium-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(25, 24, 59, 0.12);
+}
+
+/* ---- Dark Blue Top Section ---- */
+.offer-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 28px 30px 24px;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    border-radius: 24px 24px 0 0;
+}
+
+.offer-main-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 6px;
+}
+
+.offer-company-name {
+    color: #94a3b8;
+    font-weight: 600;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.offer-company-name .text-muted {
+    color: #64748b !important;
+}
+
+.offer-company-logo {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #60a5fa;
+    font-size: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    flex-shrink: 0;
+}
+
+/* ---- Light Bottom Section ---- */
+.offer-details-list {
+    margin: 0;
+    padding: 24px 30px;
+    background: #f8fafc;
+}
+
+.offer-detail-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 14px;
+    color: #1e293b;
+}
+
+.offer-detail-item:last-child {
+    margin-bottom: 0;
+}
+
+.offer-detail-icon {
+    width: 28px;
+    color: #94a3b8;
+    margin-right: 10px;
+}
+
+.offer-detail-label {
+    color: #64748b;
+    font-weight: 500;
+    width: 100px;
+}
+
+.offer-detail-value {
+    font-weight: 600;
+}
+
+/* ---- Footer — white background ---- */
+.offer-status-pills {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    background: #ffffff;
+    border-radius: 0 0 24px 24px;
+    border-top: 1px solid #f1f5f9;
+}
+
+/* Status badges */
+.status-badge-pill {
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.badge-pending {
+    background-color: #b45309;
+    color: #fef2f2;
+    border: 1px solid #fef3c7;
+}
+
+.badge-accepted {
+    background-color: #15803d;
+    color: #fef2f2;
+    border: 1px solid #dcfce7;
+}
+
+.badge-rejected {
+    background-color: #b91c1c;
+    color: #fef2f2;
+    border: 1px solid #fee2e2;
+}
+
+/* Action buttons */
+.offer-action-group {
+    display: flex;
+    gap: 12px;
+}
+
+.offer-accept-btn {
+    background-color: #19183B !important;
+    color: #ffffff !important;
+    border: none !important;
+    padding: 8px 20px !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.offer-accept-btn:hover {
+    background-color: #2d2b5e !important;
+    transform: translateY(-1px);
+}
+
+.offer-reject-btn {
+    background-color: #ffffff !important;
+    color: #ef4444 !important;
+    border: 1.5px solid #fee2e2 !important;
+    padding: 8px 20px !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.offer-reject-btn:hover {
+    background-color: #fef2f2 !important;
+}
+
+/* Empty state */
+.no-offers-empty {
+    text-align: center;
+    padding: 100px 40px;
+    background: #ffffff;
+    border-radius: 32px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .offers-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .offer-card-top {
+        padding: 24px 20px 20px;
+    }
+    
+    .offer-details-list {
+        padding: 20px;
+    }
+    
+    .offer-status-pills {
+        padding: 16px 20px;
+        flex-direction: column;
+        gap: 12px;
+        align-items: stretch;
+    }
+    
+    .offer-action-group {
+        width: 100%;
+    }
+    
+    .offer-accept-btn,
+    .offer-reject-btn {
+        flex: 1;
+    }
+}

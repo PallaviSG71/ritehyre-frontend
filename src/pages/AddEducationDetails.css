@@ -1,0 +1,83 @@
+.add-education-details-page {
+  background-color: #f8fafc;
+  min-height: 100vh;
+  padding-bottom: 50px;
+}
+
+.add-education-details-container {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.add-education-details-title {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #19183B;
+  margin-bottom: 10px;
+  letter-spacing: -0.5px;
+}
+
+.add-education-details-card {
+  padding: 40px;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  background-color: #f1f5f9; /* Light Gray Container */
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+  margin-top: 30px;
+}
+
+.add-education-details-form .form-label {
+  font-weight: 600;
+  color: #4a5568;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.add-education-details-form .form-control {
+  border-radius: 10px;
+  padding: 12px 18px;
+  border: 1.5px solid #cbd5e1;
+  background-color: #ffffff; /* White input fields */
+  color: #333333;
+  transition: all 0.2s ease;
+  margin-bottom: 20px;
+}
+
+.add-education-details-form .form-control:focus {
+  border-color: #19183B;
+  box-shadow: 0 0 0 3px rgba(25, 24, 59, 0.1);
+  outline: none;
+}
+
+.add-education-details-form .form-check {
+  margin-bottom: 25px;
+  padding-left: 0;
+}
+
+.add-education-details-submit-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.add-education-details-submit-button {
+  width: 100%;
+  max-width: 280px;
+  background-color: #19183B !important; /* Dark Blue */
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 35px !important;
+  padding: 12px 30px !important;
+  font-weight: 700 !important;
+  font-size: 1.05rem !important;
+  box-shadow: 0 8px 20px rgba(25, 24, 59, 0.2) !important;
+  transition: all 0.3s ease !important;
+}
+
+.add-education-details-submit-button:hover {
+  background-color: #2d2b63 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(25, 24, 59, 0.3) !important;
+}

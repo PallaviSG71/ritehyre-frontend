@@ -1,0 +1,308 @@
+/* ====== CandidateApplies — Split Card Design (matches ViewOffers) ====== */
+
+.applied-jobs-page {
+    background-color: #f2f4f7;
+    min-height: 100vh;
+    padding: 60px 20px;
+}
+
+.applied-jobs-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.applied-jobs-header-section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.applied-jobs-title {
+    color: #19183B;
+    font-weight: 700;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.applied-jobs-subtitle {
+    color: #64748b;
+    font-size: 16px;
+}
+
+.applied-nav-wrapper {
+    margin-top: 35px;
+    background: #ffffff;
+    padding: 12px;
+    border-radius: 100px;
+    display: inline-block;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+}
+
+.applied-nav-wrapper .nav-pills .nav-link {
+    border-radius: 100px;
+    padding: 10px 24px;
+    font-weight: 600;
+    color: #64748b;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.applied-nav-wrapper .nav-pills .nav-link:hover {
+    color: #19183B;
+    background: #f8fafc;
+}
+
+.applied-nav-wrapper .nav-pills .nav-link.active {
+    background: #19183B !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(25, 24, 59, 0.2);
+}
+
+/* Grid */
+.applied-jobs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 30px;
+}
+
+/* Card — split design */
+.applied-job-card {
+    border-radius: 24px;
+    border: none;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.applied-job-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(25, 24, 59, 0.12);
+}
+
+/* ---- Dark Blue Top Section ---- */
+.applied-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 28px 30px 24px;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    border-radius: 24px 24px 0 0;
+}
+
+.applied-card-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 6px;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.applied-card-title:hover {
+    color: #60a5fa;
+}
+
+.applied-card-company {
+    color: #94a3b8;
+    font-weight: 600;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.applied-card-logo {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #60a5fa;
+    font-size: 24px;
+    font-weight: 800;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    flex-shrink: 0;
+}
+
+/* ---- Light Bottom Section ---- */
+.applied-details-list {
+    margin: 0;
+    padding: 24px 30px;
+    background: #f8fafc;
+}
+
+.applied-detail-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 14px;
+    color: #1e293b;
+}
+
+.applied-detail-item:last-child {
+    margin-bottom: 0;
+}
+
+.applied-detail-icon {
+    width: 28px;
+    color: #94a3b8;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.applied-detail-label {
+    color: #64748b;
+    font-weight: 500;
+    width: 100px;
+    flex-shrink: 0;
+}
+
+.applied-detail-value {
+    font-weight: 600;
+}
+
+/* ---- Footer — white background ---- */
+.applied-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    background: #ffffff;
+    border-radius: 0 0 24px 24px;
+    border-top: 1px solid #f1f5f9;
+}
+
+/* Status badges */
+.status-badge-pill {
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.badge-applied {
+    background-color: #1d4ed8;
+    color: #ffffff;
+    border: 1px solid #bfdbfe;
+}
+
+.badge-pending {
+    background-color: #b45309;
+    color: #fef2f2;
+    border: 1px solid #fef3c7;
+}
+
+.badge-accepted {
+    background-color: #15803d;
+    color: #fef2f2;
+    border: 1px solid #dcfce7;
+}
+
+.badge-rejected {
+    background-color: #b91c1c;
+    color: #fef2f2;
+    border: 1px solid #fee2e2;
+}
+
+.badge-review {
+    background-color: #7c3aed;
+    color: #ffffff;
+    border: 1px solid #ddd6fe;
+}
+
+.applied-card-badges {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.ccfr-badge-pill {
+    padding: 6px 12px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #fff;
+    border: 1px solid #334155;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* View Details button */
+.btn-view-details {
+    background-color: #19183B;
+    color: #ffffff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-view-details:hover {
+    background-color: #2d2b5e;
+    transform: translateY(-1px);
+}
+
+/* Empty state */
+.no-applied-jobs {
+    text-align: center;
+    padding: 100px 40px;
+    background: #ffffff;
+    border-radius: 32px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+
+.no-applied-jobs h3 {
+    color: #19183B;
+    font-weight: 700;
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+.no-applied-jobs p {
+    color: #64748b;
+    max-width: 400px;
+    margin: 12px auto 0;
+}
+
+/* Loading state */
+.applied-loading {
+    text-align: center;
+    padding: 100px 40px;
+    background: #ffffff;
+    border-radius: 32px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .applied-jobs-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .applied-jobs-page {
+        padding: 40px 16px;
+    }
+
+    .applied-card-top {
+        padding: 24px 20px 20px;
+    }
+
+    .applied-details-list {
+        padding: 20px;
+    }
+
+    .applied-card-footer {
+        padding: 16px 20px;
+        flex-direction: column;
+        gap: 12px;
+        align-items: stretch;
+    }
+}

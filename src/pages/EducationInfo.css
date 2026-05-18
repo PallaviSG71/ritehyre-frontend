@@ -1,0 +1,216 @@
+.education-form-container {
+  max-width: 1100px;
+  /* Expanded width */
+  margin: 40px auto;
+  padding: 0 40px;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #19183B;
+  margin-bottom: 40px;
+  letter-spacing: -0.5px;
+}
+
+.education-set {
+  padding: 40px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  margin-bottom: 35px;
+  background-color: #f1f5f9;
+  /* Professional Light Gray */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.education-set:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.education-set h5 {
+  margin-bottom: 25px;
+  color: #19183B;
+  font-weight: 700;
+  font-size: 1.25rem;
+  border-bottom: 2px solid #f0f2f5;
+  padding-bottom: 15px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #4a5568;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.form-group .form-control {
+  border-radius: 8px;
+  padding: 14px 18px;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  /* White input fields */
+  color: #333333;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.form-group .form-control:focus {
+  border-color: #19183B;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(25, 24, 59, 0.1);
+}
+
+.education-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #f0f2f5;
+}
+
+.education-buttons .btn {
+  border-radius: 30px;
+  padding: 8px 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.education-buttons .btn-primary {
+  background-color: #19183B;
+  border-color: #19183B;
+}
+
+.education-buttons .btn-primary:hover {
+  background-color: #2d2b63;
+  transform: scale(1.05);
+}
+
+.education-buttons .btn-danger {
+  background-color: transparent;
+  color: #dc3545;
+  border: 1.5px solid #dc3545;
+}
+
+.education-buttons .btn-danger:hover {
+  background-color: #dc3545;
+  color: #ffffff;
+}
+
+.form-actions {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 40px;
+  margin-bottom: 60px;
+}
+
+.form-actions .btn {
+  background-color: #19183B;
+  border-color: #19183B;
+  border-radius: 30px;
+  padding: 12px 40px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  box-shadow: 0 8px 20px rgba(25, 24, 59, 0.2);
+  transition: all 0.3s ease;
+}
+
+.form-actions .btn:hover {
+  background-color: #2d2b63;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(25, 24, 59, 0.3);
+}
+
+.alert-message {
+  max-width: 800px;
+  margin: 20px auto;
+  border-radius: 12px;
+}
+
+.btn-dark-blue {
+  background-color: #19183B !important;
+  color: #ffffff !important;
+  border: none !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  padding: 10px 20px !important;
+  transition: all 0.2s ease !important;
+}
+
+.btn-dark-blue:hover {
+  background-color: #0d0c26 !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Modal Professional Theme */
+.professional-modal .modal-content {
+  background-color: #fcfdfe !important;
+  border-radius: 18px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+  padding: 5px;
+  max-width: 380px;
+  /* Reduced width slightly more */
+  margin: 0 auto;
+}
+
+.professional-modal .modal-header {
+  background-color: transparent;
+  padding: 10px 20px 0;
+  /* Reduced top padding */
+  border-bottom: none;
+}
+
+.professional-modal .modal-title {
+  color: #19183B;
+  font-size: 1.2rem;
+  /* Slighly smaller */
+  font-weight: 700;
+  width: 100%;
+  text-align: center;
+}
+
+.professional-modal .modal-body {
+  padding: 10px 25px;
+  /* Reduced vertical padding */
+}
+
+.professional-modal .modal-body p {
+  color: #555;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.professional-modal .modal-footer {
+  padding: 5px 0 15px;
+  /* Reduced height from both sides */
+  border-top: none;
+}
+
+.professional-modal .btn-dark-blue {
+  border-radius: 30px;
+  padding: 6px 30px;
+  /* Slimmer button */
+  font-weight: 600;
+  font-size: 0.9rem;
+  background-color: #19183B !important;
+  border: none !important;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.professional-modal .btn-dark-blue:hover {
+  background-color: #2d2b63 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(25, 24, 59, 0.25);
+}

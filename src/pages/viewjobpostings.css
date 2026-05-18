@@ -1,0 +1,239 @@
+.view-jobs-page {
+    background-color: #f8fafc;
+    min-height: 100vh;
+    padding-bottom: 60px;
+}
+
+.view-jobs-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.view-jobs-header-section {
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.view-jobs-title {
+    color: #0f172a;
+    font-weight: 800;
+    font-size: 32px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.view-jobs-subtitle {
+    color: #64748b;
+    font-size: 16px;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Grid */
+.jobs-grid-premium {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 30px;
+}
+
+.applicants-grid-premium {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+/* Premium Card Design */
+.job-posting-premium-card {
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+    cursor: pointer;
+    border: 1px solid #f1f5f9;
+    display: flex;
+    flex-direction: column;
+}
+
+.job-posting-premium-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+}
+
+/* Header - Dark Blue Section */
+.posting-card-top-header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    padding: 28px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.job-post-main-title {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.3px;
+    line-height: 1.3;
+}
+
+.job-post-id-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #94a3b8;
+    border-radius: 50px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.job-post-category-icon {
+    width: 48px;
+    height: 48px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #60a5fa;
+    font-size: 22px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    flex-shrink: 0;
+}
+
+/* Details - Half White Section */
+.job-post-details-section {
+    padding: 24px 30px;
+    background: #f8fafc;
+    flex-grow: 1;
+}
+
+.post-detail-row {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.post-detail-row:last-child {
+    margin-bottom: 0;
+}
+
+.post-detail-icon {
+    width: 24px;
+    color: #94a3b8;
+    margin-right: 12px;
+    font-size: 14px;
+    margin-top: 3px;
+    text-align: center;
+}
+
+.post-detail-label {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 500;
+    width: 85px;
+    flex-shrink: 0;
+}
+
+.post-detail-value {
+    color: #1e293b;
+    font-size: 14px;
+    font-weight: 600;
+    flex: 1;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+/* Footer - White Section */
+.job-post-footer-actions {
+    padding: 20px 30px;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f1f5f9;
+}
+
+.applicant-stat-pill {
+    font-size: 13px;
+    font-weight: 700;
+    color: #19183B;
+    background: #eff6ff;
+    padding: 6px 16px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.view-details-action {
+    font-size: 14px;
+    font-weight: 600;
+    color: #19183B;
+    display: flex;
+    align-items: center;
+    transition: gap 0.2s;
+}
+
+.job-posting-premium-card:hover .view-details-action {
+    gap: 4px;
+}
+
+/* No Jobs State */
+.no-jobs-wrapper {
+    background: #ffffff;
+    border-radius: 32px;
+    padding: 80px 40px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+    border: 1px solid #f1f5f9;
+}
+
+.post-job-btn {
+    background: #19183B;
+    color: #ffffff;
+    border: none;
+    padding: 14px 32px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.2s;
+}
+
+.post-job-btn:hover {
+    background: #2d2b5e;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(25, 24, 59, 0.15);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .applicants-grid-premium {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .jobs-grid-premium {
+        grid-template-columns: 1fr;
+    }
+    
+    .view-jobs-title {
+        font-size: 26px;
+    }
+
+    .posting-card-top-header {
+        padding: 20px;
+    }
+
+    .job-post-details-section {
+        padding: 20px;
+    }
+}

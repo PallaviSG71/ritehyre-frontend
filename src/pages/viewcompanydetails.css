@@ -1,0 +1,237 @@
+.company-view-container {
+    background-color: #f8fafc;
+    min-height: 100vh;
+    padding-bottom: 60px;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Profiles Header */
+.company-profile-header {
+    background: white;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 40px 20px;
+    margin-bottom: 40px;
+}
+
+.header-content-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.company-avatar-large {
+    width: 100px;
+    height: 100px;
+    background: #0f172a;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    border-radius: 16px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1);
+}
+
+.company-main-meta h1 {
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0 0 10px 0;
+}
+
+.company-sub-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 15px;
+}
+
+.info-stat {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #475569;
+    font-size: 0.95rem;
+}
+
+.info-stat svg {
+    color: #64748b;
+}
+
+.info-stat a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Listings Section */
+.listings-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.listings-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.listings-title-row h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+}
+
+/* Job Cards Grid */
+.job-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+    border: none;
+}
+
+.opportunity-card {
+    background: white;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.opportunity-card-compact {
+    padding: 20px 22px;
+}
+
+.opportunity-card:hover {
+    border-color: #3b82f6;
+    box-shadow: 0 12px 24px -6px rgba(59, 130, 246, 0.12);
+    transform: translateY(-3px);
+}
+
+.opportunity-badge {
+    display: inline-block;
+    width: fit-content;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.73rem;
+    font-weight: 600;
+    color: white;
+    background: #2563eb;
+    margin-bottom: 10px;
+    letter-spacing: 0.3px;
+}
+
+.opportunity-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 12px;
+}
+
+/* Info grid for compact cards */
+.opportunity-info-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.opportunity-info-grid .info-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.82rem;
+    color: #475569;
+}
+
+.opportunity-info-grid .info-icon {
+    color: #22c55e;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+}
+
+.opportunity-desc {
+    font-size: 0.9rem;
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.opportunity-highlights {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.opportunity-highlights li {
+    font-size: 0.88rem;
+    color: #334155;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.opportunity-highlights li::before {
+    content: none;
+}
+
+.btn-view-details {
+    background: #0f172a;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s;
+    margin-top: auto;
+    width: fit-content;
+}
+
+.btn-view-details:hover {
+    background: #1e293b;
+}
+
+.empty-view {
+    text-align: center;
+    padding: 80px 20px;
+    background: white;
+    border-radius: 16px;
+    border: 1px dashed #cbd5e1;
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 768px) {
+    .header-content-inner {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .company-sub-info {
+        justify-content: center;
+    }
+
+    .job-cards-grid {
+        grid-template-columns: 1fr;
+    }
+}

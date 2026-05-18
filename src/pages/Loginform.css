@@ -1,0 +1,134 @@
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e5e5e5;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+  flex-direction: row; /* side by side on desktop */
+  min-height: 520px;
+  background: #fff;
+}
+
+/* LEFT PANEL */
+.login-left {
+  flex: 1;
+  background: #19183B;
+  color: white;
+  padding: 60px 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-left h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.login-left p {
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+.know-more-btn {
+  width: 140px;
+  margin-top: 30px;
+  padding: 10px;
+  border-radius: 25px;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.know-more-btn:hover {
+  background: white;
+  color: #19183B;
+}
+
+/* RIGHT PANEL */
+.login-right {
+  flex: 1;
+  background: #E7F2EF;
+  padding: 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-right h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-btn {
+  margin-top: 20px;
+  width: 100%;
+  border-radius: 25px;
+  background: #19183B;
+  border: none;
+}
+
+.login-btn:hover {
+  background-color: #0e2347 !important;
+}
+
+.register-text {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.divider {
+  text-align: center;
+  margin: 15px 0;
+  color: gray;
+}
+
+.login-alert {
+  margin: 10px;
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+@media (max-width: 768px) {
+  .login-card {
+    flex-direction: column; /* stack panels */
+    min-height: auto;
+  }
+
+  .login-left, .login-right {
+    width: 100%;
+    padding: 30px 20px;
+  }
+
+  .login-left h2 {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .login-left p {
+    text-align: center;
+  }
+
+  .login-right h3 {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .know-more-btn {
+    margin: 20px auto 0 auto;
+    display: block;
+  }
+}

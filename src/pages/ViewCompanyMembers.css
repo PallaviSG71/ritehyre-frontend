@@ -1,0 +1,254 @@
+/* ─── ViewCompanyMembers.css ─── */
+
+.members-page-wrapper {
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+/* Dark Blue Hero Section */
+.members-hero-section {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  padding: 160px 20px 180px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-deco-1 {
+  position: absolute;
+  top: 10%;
+  left: 5%;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(59,130,246,0.1) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero-deco-2 {
+  position: absolute;
+  bottom: 20%;
+  right: 10%;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(96,165,250,0.05) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.members-hero-title {
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 2.5rem;
+  letter-spacing: -0.5px;
+  margin: 0 0 15px;
+}
+
+.members-hero-title span {
+  color: #3b82f6;
+}
+
+.hero-title-divider {
+  width: 60px;
+  height: 4px;
+  border-radius: 2px;
+  background: #3b82f6;
+  margin: 0 auto 20px;
+}
+
+.members-hero-subtitle {
+  color: #94a3b8;
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+/* Content Section */
+.members-content-container {
+  max-width: 1250px;
+  margin: -100px auto 0;
+  padding: 0 25px 80px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Empty State Card */
+.empty-members-card {
+  max-width: 500px;
+  border-radius: 24px;
+  background: #ffffff;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+}
+
+.empty-icon-wrap {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  margin: 0 auto 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.add-member-btn-hero {
+  background-color: #1e293b;
+  color: white;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 12px 40px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(30,41,59,0.2);
+  border: none;
+}
+
+.add-member-btn-hero:hover {
+  background-color: #334155;
+  transform: translateY(-2px);
+  color: white;
+}
+
+/* Member Card */
+.professional-member-card {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+  background: #ffffff;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: none;
+  height: 100%;
+}
+
+.professional-member-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+}
+
+.card-header-banner {
+  height: 90px;
+  width: 100%;
+  background: linear-gradient(135deg, #0f172a 0%, #334155 100%);
+  position: relative;
+}
+
+.banner-deco {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.05);
+  transform: rotate(15deg);
+}
+
+.member-card-body {
+  margin-top: -45px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.member-avatar-wrap {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  border: 5px solid #ffffff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #1e293b;
+  z-index: 3;
+}
+
+.member-name {
+  color: #0f172a;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+  margin-bottom: 4px;
+}
+
+.member-designation {
+  color: #3b82f6;
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-bottom: 18px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.member-contact-info {
+  background-color: #f8fafc;
+  padding: 14px;
+  border-radius: 14px;
+  color: #475569;
+  font-size: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.contact-icon {
+  margin-right: 12px;
+  color: #64748b;
+}
+
+.status-badge-wrap {
+  margin-bottom: 24px;
+}
+
+.status-badge-custom {
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.status-active {
+  background-color: #ecfdf5;
+  color: #059669;
+  border: 1px solid #d1fae5;
+}
+
+.status-pending {
+  background-color: #fffbeb;
+  color: #d97706;
+  border: 1px solid #fef3c7;
+}
+
+.remove-member-btn {
+  background: #fff1f2;
+  color: #e11d48;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+  padding: 10px;
+  border: 1px solid #ffe4e6;
+  width: 100%;
+  margin-top: auto;
+}
+
+.remove-member-btn:hover {
+  background: #ffe4e6;
+  transform: scale(1.02);
+  color: #be123c;
+}

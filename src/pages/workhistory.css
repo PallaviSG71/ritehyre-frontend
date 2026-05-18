@@ -1,0 +1,109 @@
+.workhistory-form-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 40px;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #19183B;
+  margin-bottom: 40px;
+  letter-spacing: -0.5px;
+}
+
+.work-set,
+.certificate-set,
+.education-set {
+  padding: 40px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  margin-bottom: 35px;
+  background-color: #f1f5f9;
+  /* Professional Light Gray */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.work-set h5,
+.certificate-set h5,
+.education-set h5 {
+  margin-bottom: 25px;
+  color: #19183B;
+  font-weight: 700;
+  font-size: 1.25rem;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 15px;
+}
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #4a5568;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.form-group .form-control {
+  border-radius: 8px;
+  padding: 14px 18px;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  /* White input fields */
+  color: #333333;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.form-group .form-control:focus {
+  border-color: #19183B;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(25, 24, 59, 0.1);
+  outline: none;
+}
+
+.work-buttons,
+.certificate-buttons,
+.education-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.form-actions {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 40px;
+  margin-bottom: 60px;
+}
+
+.radio-row {
+  display: flex;
+  gap: 30px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+.btn-dark-blue {
+  background-color: #19183B !important;
+  color: #ffffff !important;
+  border: none !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  padding: 10px 20px !important;
+  transition: all 0.2s ease !important;
+}
+
+.btn-dark-blue:hover {
+  background-color: #0d0c26 !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}

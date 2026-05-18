@@ -1,0 +1,127 @@
+.settings-page-container {
+  background-color: #f8fafc;
+  min-height: 100vh;
+  padding: 60px 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+.settings-card-professional {
+  max-width: 500px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  padding: 40px;
+  border: 1px solid #e2e8f0;
+}
+
+.settings-title-premium {
+  font-weight: 800;
+  color: #0f172a;
+  font-size: 1.85rem;
+  margin-bottom: 30px;
+  text-align: center;
+  letter-spacing: -0.025em;
+}
+
+.settings-label-custom {
+  font-weight: 600;
+  color: #475569;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+.settings-input-custom {
+  border-radius: 10px;
+  padding: 12px 16px;
+  border: 1px solid #cbd5e1;
+  transition: all 0.2s;
+  font-size: 1rem;
+}
+
+.settings-input-custom:focus {
+  border-color: #213269;
+  box-shadow: 0 0 0 3px rgba(33, 50, 105, 0.1);
+}
+
+.settings-btn-premium {
+  width: 100%;
+  background-color: #1f2f5c;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 30px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.settings-btn-premium:hover {
+  background-color: #1f2f5c;
+  /* keep same color */
+  color: white;
+  /* keep text white */
+}
+
+.settings-btn-premium:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.settings-back-link {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: #64748b;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.settings-back-link:hover {
+  color: #213269;
+  text-decoration: underline;
+}
+
+/* For Settings Hub (the menu) */
+.settings-hub-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.settings-hub-btn {
+  display: flex;
+  align-items: center;
+  padding: 18px 24px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  color: #1e293b;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s;
+  font-size: 1.05rem;
+  justify-content: space-between;
+}
+
+.settings-hub-btn:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  transform: translateX(4px);
+}
+
+.settings-hub-btn.logout {
+  color: #ef4444;
+  border-color: #fee2e2;
+}
+
+.settings-hub-btn.logout:hover {
+  background: #fef2f2;
+}
+
+.settings-icon {
+  margin-right: 12px;
+  font-size: 1.25rem;
+}

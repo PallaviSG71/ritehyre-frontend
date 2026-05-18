@@ -1,0 +1,135 @@
+.add-job-container {
+    background: #f4f7f6;
+    min-height: 100vh;
+    padding: 60px 20px;
+    font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.add-job-card {
+    max-width: 850px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.add-job-header {
+    background: #ffffff;
+    padding: 40px 40px 20px;
+    border-bottom: 1px solid #eaeef2;
+    text-align: center;
+}
+
+.add-job-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+}
+
+.add-job-subtitle {
+    color: #6b7280;
+    font-size: 1.05rem;
+    margin: 0;
+}
+
+.add-job-body {
+    padding: 40px;
+    background: #ffffff;
+}
+
+.premium-form-section {
+    margin-bottom: 40px;
+}
+
+.section-premium-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #374151;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Floating Label Overrides */
+.premium-floating .form-control {
+    border-radius: 12px;
+    border: 2px solid #e5e7eb;
+    background-color: #f9fafb;
+    color: #111827;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.premium-floating .form-control:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+    background-color: #ffffff;
+}
+
+.premium-floating label {
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.premium-floating .form-control:focus ~ label,
+.premium-floating .form-control:not(:placeholder-shown) ~ label {
+    color: #6366f1;
+    font-weight: 600;
+}
+
+.form-actions-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+    padding-top: 24px;
+    border-top: 1px solid #eaeef2;
+}
+
+.submit-job-btn {
+    background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+.submit-job-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(99, 102, 241, 0.4);
+}
+
+.submit-job-btn:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.cancel-job-btn {
+    background: white;
+    border: 2px solid #e5e7eb;
+    color: #4b5563;
+    padding: 12px 28px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cancel-job-btn:hover {
+    background: #f3f4f6;
+    color: #111827;
+}

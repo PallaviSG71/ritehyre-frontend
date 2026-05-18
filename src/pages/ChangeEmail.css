@@ -1,0 +1,127 @@
+.change-email-page {
+    background-color: #f2f4f7;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.change-email-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 600px;
+    padding: 45px;
+    border-radius: 24px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    border: none;
+}
+
+.change-email-title {
+    color: #19183B;
+    font-weight: 700;
+    font-size: 28px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.change-email-subtitle {
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 35px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.change-email-input-group {
+    margin-bottom: 24px;
+}
+
+.change-email-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 14px;
+}
+
+.change-email-input {
+    background-color: #f8fafc !important;
+    border: 2px solid #e2e8f0 !important;
+    border-radius: 14px !important;
+    padding: 12px 16px !important;
+    font-size: 15px !important;
+    transition: all 0.3s ease !important;
+}
+
+.change-email-input:focus {
+    border-color: #19183B !important;
+    box-shadow: 0 0 0 4px rgba(25, 24, 59, 0.1) !important;
+    background-color: #ffffff !important;
+}
+
+.change-email-input[readonly] {
+    background-color: #f1f5f9 !important;
+    color: #64748b !important;
+    cursor: default;
+}
+
+.change-email-submit-btn {
+    background-color: #19183B !important;
+    color: #ffffff !important;
+    border: none !important;
+    padding: 14px !important;
+    border-radius: 14px !important;
+    font-weight: 700 !important;
+    font-size: 16px !important;
+    width: 100% !important;
+    margin-top: 10px !important;
+    transition: all 0.3s ease !important;
+}
+
+.change-email-submit-btn:hover {
+    background-color: #0f0d2a !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(25, 24, 59, 0.15);
+}
+
+.change-email-submit-btn:disabled {
+    background-color: #94a3b8 !important;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+.change-email-cancel-btn {
+    background-color: transparent !important;
+    color: #64748b !important;
+    border: 2px solid #e2e8f0 !important;
+    padding: 14px !important;
+    border-radius: 14px !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    width: 100% !important;
+    margin-top: 12px !important;
+    transition: all 0.3s ease !important;
+}
+
+.change-email-cancel-btn:hover {
+    background-color: #f8fafc !important;
+    color: #19183B !important;
+    border-color: #cbd5e1 !important;
+}
+
+.otp-section {
+    background-color: #f8fafc;
+    border: 2px dashed #e2e8f0;
+    padding: 24px;
+    border-radius: 18px;
+    margin-top: 20px;
+}
+
+.otp-title {
+    font-weight: 700;
+    color: #19183B;
+    font-size: 32px;
+    margin-bottom: 15px;
+    text-align: center;
+}

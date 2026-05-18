@@ -1,0 +1,127 @@
+.add-member-page {
+  background: linear-gradient(135deg, #f0f4ff 0%, #f9fafb 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px; /* Account for navbar */
+}
+
+.add-member-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.add-member-glass-card {
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.08);
+  padding: 3rem;
+  width: 100%;
+  max-width: 550px;
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  transition: all 0.3s ease;
+}
+
+.add-member-glass-card:hover {
+  box-shadow: 0 40px 80px -15px rgba(15, 23, 42, 0.12);
+}
+
+.add-member-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.add-member-header h2 {
+  font-weight: 800;
+  color: #1e1b4b;
+  font-size: 2rem;
+  letter-spacing: -0.025em;
+  margin-bottom: 0.5rem;
+}
+
+.add-member-header p {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.form-group-custom {
+  margin-bottom: 1.5rem;
+}
+
+.form-group-custom label {
+  display: block;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.form-group-custom .form-control,
+.form-group-custom .form-select {
+  background-color: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 12px !important;
+  padding: 0.8rem 1.2rem !important;
+  font-size: 0.95rem !important;
+  color: #1e293b !important;
+  transition: all 0.2s ease;
+}
+
+.form-group-custom .form-control:focus,
+.form-group-custom .form-select:focus {
+  background-color: #ffffff !important;
+  border-color: #6366f1 !important;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1) !important;
+  outline: none;
+}
+
+/* Custom button for premium look */
+.submit-btn-premium {
+  background: #1e1b4b !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 12px !important;
+  padding: 1rem 2rem !important;
+  font-weight: 600 !important;
+  font-size: 1rem !important;
+  width: 100%;
+  margin-top: 1rem;
+  transition: all 0.3s ease !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.submit-btn-premium:hover {
+  background: #2d2669 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px -5px rgba(30, 27, 75, 0.3);
+}
+
+.submit-btn-premium:active {
+  transform: translateY(0);
+}
+
+/* Alert styling within the container */
+.alert-premium {
+  border-radius: 12px !important;
+  margin-bottom: 2rem !important;
+  border: none !important;
+  padding: 1rem 1.5rem !important;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+@media (max-width: 576px) {
+  .add-member-glass-card {
+    padding: 2rem;
+  }
+}
+
+.existing-members-section {
+  width: 100%;
+  max-width: 800px;
+}

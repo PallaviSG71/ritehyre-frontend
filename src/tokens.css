@@ -1,0 +1,268 @@
+/* ================================================================
+   tokens.css  –  Premium Tokens Page Styles
+   Palette: deep navy bg · purple/blue accents (matching coin image)
+   ================================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ── Page Wrapper ── */
+.tokens-page-wrapper {
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0d0e2c 0%, #12143a 50%, #1a1060 100%);
+  padding: 60px 40px 80px;
+  color: #e8e8f8;
+}
+
+/* ── Hero Section ── */
+.tokens-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1100px;
+  margin: 0 auto 70px;
+  flex-wrap: wrap;
+}
+
+.tokens-hero-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.tokens-eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #a78bfa, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 14px;
+}
+
+.tokens-hero-title {
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0 0 20px;
+  background: linear-gradient(135deg, #ffffff 0%, #c4b5fd 60%, #818cf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.tokens-hero-subtitle {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: rgba(200, 200, 240, 0.75);
+  max-width: 480px;
+  margin: 0;
+}
+
+/* ── Token Image ── */
+.tokens-hero-img-wrap {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tokens-img {
+  width: clamp(220px, 30vw, 360px);
+  filter: drop-shadow(0 0 40px rgba(139, 92, 246, 0.55));
+  animation: tokenFloat 4s ease-in-out infinite;
+}
+
+@keyframes tokenFloat {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50%       { transform: translateY(-18px) rotate(2deg); }
+}
+
+/* ── Cards Row ── */
+.tokens-cards-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 28px;
+  max-width: 1100px;
+  margin: 0 auto 60px;
+}
+
+/* ── Individual Card ── */
+.tokens-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 24px;
+  padding: 40px 36px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  overflow: hidden;
+}
+
+.tokens-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(167, 139, 250, 0.5), rgba(96, 165, 250, 0.2));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.tokens-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 60px rgba(139, 92, 246, 0.3);
+  border-color: rgba(167, 139, 250, 0.4);
+}
+
+/* Accent top bar per card variant */
+.tokens-card--balance::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  border-radius: 24px 24px 0 0;
+  background: linear-gradient(90deg, #a78bfa, #818cf8);
+}
+
+.tokens-card--recharge::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  border-radius: 24px 24px 0 0;
+  background: linear-gradient(90deg, #60a5fa, #34d399);
+}
+
+/* Card icon */
+.tokens-card-icon {
+  font-size: 2.8rem;
+  margin-bottom: 18px;
+  filter: drop-shadow(0 0 12px rgba(139, 92, 246, 0.6));
+}
+
+/* Card title */
+.tokens-card-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #f0eeff;
+  margin: 0 0 10px;
+}
+
+/* Card description */
+.tokens-card-desc {
+  font-size: 0.95rem;
+  color: rgba(200, 200, 240, 0.65);
+  margin-bottom: 26px;
+  line-height: 1.6;
+}
+
+/* Balance badge */
+.tokens-balance-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, rgba(167, 139, 250, 0.2), rgba(129, 140, 248, 0.2));
+  border: 1px solid rgba(167, 139, 250, 0.4);
+  border-radius: 50px;
+  padding: 10px 28px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #c4b5fd;
+  letter-spacing: 0.04em;
+}
+
+/* Recharge button */
+.tokens-recharge-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #7c3aed, #3b82f6);
+  border: none;
+  border-radius: 50px;
+  padding: 12px 36px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  transition: opacity 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 6px 24px rgba(124, 58, 237, 0.45);
+}
+
+.tokens-recharge-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.04);
+  box-shadow: 0 10px 32px rgba(124, 58, 237, 0.65);
+}
+
+/* ── Feature Highlights ── */
+.tokens-features {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tokens-feature-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 16px;
+  padding: 24px 32px;
+  width: 160px;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.tokens-feature-item:hover {
+  background: rgba(139, 92, 246, 0.12);
+  transform: translateY(-4px);
+}
+
+.tokens-feature-icon {
+  font-size: 1.9rem;
+}
+
+.tokens-feature-item p {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: rgba(220, 215, 255, 0.85);
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .tokens-page-wrapper {
+    padding: 40px 20px 60px;
+  }
+
+  .tokens-hero {
+    flex-direction: column;
+    text-align: center;
+    margin-bottom: 50px;
+  }
+
+  .tokens-hero-subtitle {
+    margin: 0 auto;
+  }
+
+  .tokens-img {
+    width: 220px;
+  }
+
+  .tokens-feature-item {
+    width: 140px;
+    padding: 20px 20px;
+  }
+}
